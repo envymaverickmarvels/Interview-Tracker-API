@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm --version)",
+      "Bash(npm list=\">nest --version *)",
+      "Bash(nest *)",
+      "Bash(timeout 30 npm run build)",
+      "Bash(npm install *)",
+      "Bash(read *)"
+    ]
+  }
+}
