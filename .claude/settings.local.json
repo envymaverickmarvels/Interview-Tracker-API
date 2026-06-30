@@ -6,7 +6,8 @@
       "Bash(nest *)",
       "Bash(timeout 30 npm run build)",
       "Bash(npm install *)",
-      "Bash(read *)"
+      "Bash(read *)",
+      "mcp__render__update_environment_variables"
     ]
   }
 }
